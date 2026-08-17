@@ -1,0 +1,14 @@
+{
+  "version": "0.2.0",
+  "configurations": [
+    {
+      "name": "Run relation-disentangled LGC experiment",
+      "type": "debugpy",
+      "request": "launch",
+      "python": "D:\\dev\\IDEs\\miniconda3\\envs\\dpl_py310\\python.exe",
+      "program": "${workspaceFolder}/run_from_vscode.py",
+      "console": "integratedTerminal",
+      "justMyCode": true
+    }
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "best_epoch": 5,
+  "validation_auprc": 0.37822554328804187,
+  "test": {
+    "auprc": 0.4172512968437391,
+    "auroc": 0.869151574338506,
+    "mcc": 0.3920419650087625,
+    "f1": 0.43003194888178914,
+    "precision": 0.3755580357142857,
+    "recall": 0.5029895366218237,
+    "threshold": 0.8700000000000002
+  },
+  "timestamp_utc": "2026-08-17T00:21:08.254614+00:00",
+  "split_protocol": "explicit_directories:train=/myproj/features/merged/RNA_Train;val=/myproj/features/merged/RNA_Valid;test=/myproj/features/merged/RNA_Test"
+}

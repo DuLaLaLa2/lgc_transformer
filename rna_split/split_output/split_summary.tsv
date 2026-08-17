@@ -1,0 +1,4 @@
+split	record_count	cluster_count	positive_residue_count	target_fraction
+train	1077	1076	21385	0.8
+valid	135	135	2680	0.1
+test	134	134	2676	0.1

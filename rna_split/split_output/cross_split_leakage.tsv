@@ -1,0 +1,3 @@
+query	query_split	target	target_split	sequence_identity	query_coverage	target_coverage
+R000067	train	R000609	test	38.100	0.924	0.932
+R000980	train	R000611	valid	40.200	0.857	0.855
