@@ -10,18 +10,27 @@ from tqdm import tqdm
 # 0. 手动配置区域
 # =====================================================
 
-PROJECT_DIR = Path("/myproj")
+PROJECT_DIR = Path("/root/autodl-tmp")
 
 DATASETS = [
     # "RNA_Train",
     # "RNA_Valid",
     # "RNA_Test",
+
     # "RNA-216-RNAdetector_Train",
     # "RNA-105-RNAdetector_Valid",
     # "RNA-432-RNAdetector_Train",
     # "RNA-210-RNAdetector_Valid",
     # "RNA-412-RNAdetector_Test",
-    "RNA-161_Test"
+
+    # "RNA-495_Train",
+    # "RNA-117_Test",
+
+    # "RNA-545_Train",
+    # "RNA-161_Test",
+
+    # "RNA-663_Train",
+    "RNA-157_Test",
 ]
 
 ESM2_BASE_DIR = PROJECT_DIR / "features" / "esm2_3b"

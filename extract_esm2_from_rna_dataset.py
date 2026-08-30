@@ -18,21 +18,27 @@ from transformers import EsmTokenizer, EsmModel
 #   "RNA-495_Train"
 #   "RNA-117_Test"
 
+#   "RNA-545_Train"
+#   "RNA-161_Test"
+
+#   "RNA-663_Train"
+#   "RNA-157_Test"
+
 #   "RNA_Train"
 #   "RNA_Valid"
 #   "RNA_Test"
+
 #   "RNA-216-RNAdetector_Train"
 #   "RNA-105-RNAdetector_Valid"
 #   "RNA-432-RNAdetector_Train"
 #   "RNA-210-RNAdetector_Valid"
 #   "RNA-412-RNAdetector_Test"
 
-# "RNA-161_Test"
-DATASET_NAME = "RNA-161_Test"  # <-- 修改这里选择数据集
+DATASET_NAME = "RNA-157_Test"  # <-- 修改这里选择数据集
 
 # 项目根目录
 PROJECT_DIR = Path("/myproj")
-
+DATA_DIR  = Path("/root/autodl-tmp")
 # ESM2 3B 本地模型路径
 ESM2_MODEL_PATH = Path("/root/autodl-tmp/models/esm2_t36_3B_UR50D")
 
@@ -40,47 +46,51 @@ ESM2_MODEL_PATH = Path("/root/autodl-tmp/models/esm2_t36_3B_UR50D")
 DATASET_CONFIG = {
     "RNA-495_Train": {
         "input_file": PROJECT_DIR / "raw_data" / "RNA-495_Train.txt",
-        "out_dir": PROJECT_DIR / "features" / "esm2_3b" / "RNA-495_Train",
+        "out_dir": DATA_DIR / "features" / "esm2_3b" / "RNA-495_Train",
     },
     "RNA-117_Test": {
         "input_file": PROJECT_DIR / "raw_data" / "RNA-117_Test.txt",
-        "out_dir": PROJECT_DIR / "features" / "esm2_3b" / "RNA-117_Test",
+        "out_dir": DATA_DIR / "features" / "esm2_3b" / "RNA-117_Test",
     },
     "RNA-161_Test": {
         "input_file": PROJECT_DIR / "raw_data" / "RNA-161_Test.txt",
-        "out_dir": PROJECT_DIR / "features" / "esm2_3b" / "RNA-161_Test",
+        "out_dir": DATA_DIR / "features" / "esm2_3b" / "RNA-161_Test",
+    },
+    "RNA-157_Test": {
+        "input_file": PROJECT_DIR / "raw_data" / "RNA-157_Test.txt",
+        "out_dir": DATA_DIR / "features" / "esm2_3b" / "RNA-157_Test",
     },
     "RNA_Train": {
         "input_file": PROJECT_DIR / "raw_data" / "RNA_Train.txt",
-        "out_dir": PROJECT_DIR / "features" / "esm2_3b" / "RNA_Train",
+        "out_dir": DATA_DIR / "features" / "esm2_3b" / "RNA_Train",
     },
     "RNA_Valid": {
         "input_file": PROJECT_DIR / "raw_data" / "RNA_Valid.txt",
-        "out_dir": PROJECT_DIR / "features" / "esm2_3b" / "RNA_Valid",
+        "out_dir": DATA_DIR / "features" / "esm2_3b" / "RNA_Valid",
     },
     "RNA_Test": {
         "input_file": PROJECT_DIR / "raw_data" / "RNA_Test.txt",
-        "out_dir": PROJECT_DIR / "features" / "esm2_3b" / "RNA_Test",
+        "out_dir": DATA_DIR / "features" / "esm2_3b" / "RNA_Test",
     },
     "RNA-216-RNAdetector_Train": {
         "input_file": PROJECT_DIR / "raw_data" / "RNA-216-RNAdetector_Train.txt",
-        "out_dir": PROJECT_DIR / "features" / "esm2_3b" / "RNA-216-RNAdetector_Train",
+        "out_dir": DATA_DIR / "features" / "esm2_3b" / "RNA-216-RNAdetector_Train",
     },
     "RNA-105-RNAdetector_Valid": {
         "input_file": PROJECT_DIR / "raw_data" / "RNA-105-RNAdetector_Valid.txt",
-        "out_dir": PROJECT_DIR / "features" / "esm2_3b" / "RNA-105-RNAdetector_Valid",
+        "out_dir": DATA_DIR / "features" / "esm2_3b" / "RNA-105-RNAdetector_Valid",
     },
     "RNA-432-RNAdetector_Train": {
         "input_file": PROJECT_DIR / "raw_data" / "RNA-432-RNAdetector_Train.txt",
-        "out_dir": PROJECT_DIR / "features" / "esm2_3b" / "RNA-432-RNAdetector_Train",
+        "out_dir": DATA_DIR / "features" / "esm2_3b" / "RNA-432-RNAdetector_Train",
     },
     "RNA-210-RNAdetector_Valid": {
         "input_file": PROJECT_DIR / "raw_data" / "RNA-210-RNAdetector_Valid.txt",
-        "out_dir": PROJECT_DIR / "features" / "esm2_3b" / "RNA-210-RNAdetector_Valid",
+        "out_dir": DATA_DIR / "features" / "esm2_3b" / "RNA-210-RNAdetector_Valid",
     },
     "RNA-412-RNAdetector_Test": {
         "input_file": PROJECT_DIR / "raw_data" / "RNA-412-RNAdetector_Test.txt",
-        "out_dir": PROJECT_DIR / "features" / "esm2_3b" / "RNA-412-RNAdetector_Test",
+        "out_dir": DATA_DIR / "features" / "esm2_3b" / "RNA-412-RNAdetector_Test",
     }
 
 }

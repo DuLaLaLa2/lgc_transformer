@@ -17,21 +17,29 @@ from esm.sdk.api import ESMProtein, GenerationConfig
 
 # 建议先跑 RNA-117_Test，确认没问题后再改成 RNA-495_Train
 # 可选：
-#   "RNA-117_Test"
 #   "RNA-495_Train"
+#   "RNA-117_Test"
+
+#   "RNA-545_Train"
 #   "RNA-161_Test"
+
+#   "RNA-663_Train"
+#   "RNA-157_Test"
+
 #   "RNA_Train"
 #   "RNA_Valid"
 #   "RNA_Test"
+
 #   "RNA-216-RNAdetector_Train"
 #   "RNA-105-RNAdetector_Valid"
 #   "RNA-432-RNAdetector_Train"
 #   "RNA-210-RNAdetector_Valid"
 #   "RNA-412-RNAdetector_Test"
-DATASET_NAME = "RNA-161_Test"  # <-- 修改这里选择数据集
+
+DATASET_NAME = "RNA-157_Test"  # <-- 修改这里选择数据集
 
 # 项目根目录
-PROJECT_DIR = Path("/myproj")
+PROJECT_DIR = Path("/root/autodl-tmp")
 
 # ESM3 本地模型目录
 ESM3_MODEL_PATH = Path("/root/autodl-tmp/models/esm3-sm-open-v1")
